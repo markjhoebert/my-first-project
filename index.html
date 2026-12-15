@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mark jhoebert | Personal Portfolio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-[#f7f5f0] text-[#24231f]">
+
+    <!-- NAVIGATION -->
+    <header class="sticky top-0 z-50 border-b border-stone-200 bg-[#f7f5f0]/90 backdrop-blur">
+
+        <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+
+            <a href="#home" class="text-xl font-bold">
+                MJ<span class="text-orange-700">.</span>
+            </a>
+
+            <div class="hidden gap-7 text-sm font-semibold md:flex">
+                <a href="#about" class="hover:text-orange-700">About</a>
+                <a href="#skills" class="hover:text-orange-700">Skills</a>
+                <a href="#projects" class="hover:text-orange-700">My Works</a>
+                <a href="#contact" class="hover:text-orange-700">Contact</a>
+            </div>
+
+            <a href="#contact" class="rounded-full bg-[#24231f] px-5 py-2.5 text-sm font-semibold text-white hover:bg-orange-700">
+                Let's Talk
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
+
+        <div>
+
+            <p class="mb-5 inline-block rounded-full border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-orange-800">
+                BSCS Student • Philippines
+            </p>
+
+            <h1 class="text-5xl font-bold leading-tight sm:text-6xl">
+                Hello, I'm <br>
+                <span class="text-orange-700">Mark jhoebert.</span>
+            </h1>
+
+            <p class="mt-6 max-w-lg text-lg leading-8 text-stone-600">
+                I'm a Computer Science student learning how to turn ideas into useful and creative digital experiences.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-3">
+
+                <a href="#projects" class="rounded-full bg-orange-700 px-6 py-3 font-semibold text-white hover:bg-orange-800">
+                    View My Works
+                </a>
+
+                <a href="#about" class="rounded-full border border-stone-300 px-6 py-3 font-semibold hover:border-stone-500">
+                    About Me
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROFILE IMAGE -->
+        <div class="relative mx-auto w-full max-w-sm">
+
+            <div class="absolute -right-4 -top-4 h-full w-full rounded-[2rem] border-2 border-orange-700"></div>
+
+            <div class="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#e8dfd2]">
+
+                <img
+                    src="PFP.jpg"
+                    alt="My Profile Picture"
+                    class="h-full w-full object-cover"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="border-y border-stone-200 bg-white">
+
+        <div class="mx-auto grid max-w-6xl gap-10 px-6 py-20 md:grid-cols-2">
+
+            <div>
+
+                <p class="mb-3 text-sm font-bold uppercase tracking-widest text-orange-700">
+                    01 / About Me
+                </p>
+
+                <h2 class="text-4xl font-bold">
+                    A Little About Who I Am.
+                </h2>
+
+            </div>
+
+            <div class="space-y-5 text-lg leading-8 text-stone-600">
+
+                <p>
+                    I'm currently studying Computer Science and building my knowledge in programming and web design. I enjoy exploring technology and learning how websites are planned, designed, and created.
+                </p>
+
+                <p>
+                    My goal is to keep improving, try new ideas, and create projects that are simple, helpful, and easy to use.
+                </p>
+
+                <p class="rounded-r-xl border-l-4 border-orange-700 bg-[#f7f5f0] p-5 text-base italic text-stone-700">
+                    "Small steps every day lead to big improvements."
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="mx-auto max-w-6xl px-6 py-20">
+
+        <p class="mb-3 text-sm font-bold uppercase tracking-widest text-orange-700">
+            02 / What I Do
+        </p>
+
+        <h2 class="text-4xl font-bold">
+            Skills I'm Building
+        </h2>
+
+        <p class="mt-4 max-w-2xl leading-7 text-stone-600">
+            These are some of the tools and skills I use in my school activities and personal projects.
+        </p>
+
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+
+            <!-- HTML -->
+            <div class="rounded-2xl border border-stone-200 bg-white p-6 hover:shadow-lg">
+
+                <div class="mb-5 text-3xl">🌐</div>
+
+                <h3 class="text-xl font-bold">HTML</h3>
+
+                <p class="mt-2 text-sm leading-6 text-stone-600">
+                    Creating the structure and content of web pages.
+                </p>
+
+            </div>
+
+
+            <!-- TAILWIND -->
+            <div class="rounded-2xl border border-stone-200 bg-white p-6 hover:shadow-lg">
+
+                <div class="mb-5 text-3xl">🎨</div>
+
+                <h3 class="text-xl font-bold">Tailwind CSS</h3>
+
+                <p class="mt-2 text-sm leading-6 text-stone-600">
+                    Designing clean and responsive website layouts.
+                </p>
+
+            </div>
+
+
+            <!-- PYTHON -->
+            <div class="rounded-2xl border border-stone-200 bg-white p-6 hover:shadow-lg">
+
+                <div class="mb-5 text-3xl">🐍</div>
+
+                <h3 class="text-xl font-bold">Python</h3>
+
+                <p class="mt-2 text-sm leading-6 text-stone-600">
+                    Practicing programming logic and basic applications.
+                </p>
+
+            </div>
+
+
+            <!-- MICROSOFT OFFICE -->
+            <div class="rounded-2xl border border-stone-200 bg-white p-6 hover:shadow-lg">
+
+                <div class="mb-5 text-3xl">🖥️</div>
+
+                <h3 class="text-xl font-bold">Microsoft Office</h3>
+
+                <p class="mt-2 text-sm leading-6 text-stone-600">
+                    Preparing documents, presentations, and spreadsheets.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MY WORKS / PROJECTS SECTION -->
+    <section id="projects" class="bg-[#24231f] text-white">
+
+        <div class="mx-auto max-w-6xl px-6 py-20">
+
+            <p class="mb-3 text-sm font-bold uppercase tracking-widest text-orange-300">
+                03 / My Works
+            </p>
+
+            <h2 class="text-4xl font-bold">
+                A Few Things I've Made.
+            </h2>
+
+            <p class="mt-4 max-w-2xl leading-7 text-stone-300">
+                Here are some of my school projects, creative works, and programming activities.
+            </p>
+
+
+            <!-- PROJECT GRID -->
+            <div class="mt-10 grid gap-6 md:grid-cols-2">
+
+
+                <!-- PROJECT 1 -->
+                <div class="overflow-hidden rounded-2xl bg-[#35342f]">
+
+                    <!-- CHANGE IMAGE HERE -->
+                    <img
+                        src="access.jpg"
+                        alt="Microsoft Office Project"
+                        class="h-64 w-full object-cover"
+                    >
+
+                    <div class="p-6">
+
+                        <p class="text-xs font-bold uppercase tracking-widest text-orange-300">
+                            School Project
+                        </p>
+
+                        <h3 class="mt-2 text-2xl font-bold">
+                            Microsoft Office Activities
+                        </h3>
+
+                        <p class="mt-3 leading-7 text-stone-300">
+                            A collection of activities using Microsoft Word, Excel, and PowerPoint for school and productivity.
+                        </p>
+
+                        <p class="mt-5 text-sm font-semibold text-orange-300">
+                            Microsoft Office · Productivity
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROJECT 2 -->
+                <div class="overflow-hidden rounded-2xl bg-[#35342f]">
+
+                    <!-- CHANGE IMAGE HERE -->
+                    <img
+                        src="website.jpg"
+                        alt="Wallpaper Website Project"
+                        class="h-64 w-full object-cover"
+                    >
+
+                    <div class="p-6">
+
+                        <p class="text-xs font-bold uppercase tracking-widest text-orange-300">
+                            Web Project
+                        </p>
+
+                        <h3 class="mt-2 text-2xl font-bold">
+                            Simple Wallpaper Website
+                        </h3>
+
+                        <p class="mt-3 leading-7 text-stone-300">
+                            A simple website for displaying beautiful wallpapers and creative images.
+                        </p>
+
+                        <p class="mt-5 text-sm font-semibold text-orange-300">
+                            HTML · Tailwind CSS
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="mx-auto max-w-6xl px-6 py-20">
+
+        <div class="rounded-[2rem] bg-orange-700 px-8 py-12 text-white md:px-14 md:py-16">
+
+            <p class="mb-3 text-sm font-bold uppercase tracking-widest text-orange-100">
+                04 / Get In Touch
+            </p>
+
+            <h2 class="max-w-2xl text-4xl font-bold sm:text-5xl">
+                Have an Idea or Want to Connect?
+            </h2>
+
+            <p class="mt-5 max-w-xl leading-7 text-orange-50">
+                I'm always open to learning, sharing ideas, and connecting with other people interested in technology.
+            </p>
+
+            <a href="mailto:your.email@example.com"
+               class="mt-8 inline-block rounded-full bg-white px-6 py-3 font-bold text-orange-800 hover:bg-orange-100">
+                Email Me: markjhoebertd@gmail.com
+            </a>
+            <a href="mailto:your.email@example.com"
+               class="mt-8 inline-block rounded-full bg-white px-6 py-3 font-bold text-orange-800 hover:bg-orange-100">
+                Facebook: Jobert Delos Santos
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="border-t border-stone-200 px-6 py-7 text-center text-sm text-stone-500">
+
+        © 2026 Mark jhoebert. Made with HTML and Tailwind CSS.
+
+    </footer>
+
+</body>
+</html>
